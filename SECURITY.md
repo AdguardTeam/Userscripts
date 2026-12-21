@@ -11,17 +11,17 @@ AdGuard-Project-Version: 1
 
 Userscripts is a collection of optional AdGuard utilities, experiments, and
 filter-development and debugging tools. Compatibility varies by script, product,
-and browser, and untrusted pages carry risks.
+and browser.
 
 We assume the user controls the browser, userscript manager, and
-permissions they grant. Scripts installed from this repository are trusted; downloaded
-dependencies and external content are not.
+permissions they grant. Scripts installed from this repository are
+trusted; downloaded dependencies and external content are not.
 
 The attacker we design against controls page content, stylesheets, URLs, and
 browser storage, or supplies untrusted CSS to the Userstyle Converter.
 
-The user is responsible for scripts and settings they choose. Those settings are
-trusted; external content, including downloaded filter data, is not.
+We trust the settings the user chooses. We treat page content and stylesheets
+from external sources as untrusted.
 
 The closer a report matches the threat model above, the faster we act on it. See
 [How we triage reports](#triage).
@@ -42,8 +42,9 @@ what the attacker controls and what they need.
 You can also send a copy of your report by email to <security@adguard.com>. To
 make sure that your report reaches us, please:
 
-1. Include the words “AdGuard Userscripts” and “vulnerability” in the subject
-   line as well as a short description of the vulnerability. For example:
+1. Include the words “AdGuard Userscripts” and “vulnerability” in the
+   subject line as well as a short description of the vulnerability. For
+   example:
 
    > AdGuard Userscripts vulnerability: possible XSS attack
 
